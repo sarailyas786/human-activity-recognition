@@ -2,7 +2,7 @@
 
 ## Overview
 Classify human activities (walking, sitting, standing, stairs) from smartphone
-accelerometer and gyroscope data. Course: Big Data Analytics, Group 11.
+accelerometer and gyroscope data. Course: Big Data Analytics, Group 16.
 
 ## Commands
 - Setup: `uv sync`
