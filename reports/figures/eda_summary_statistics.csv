@@ -1,0 +1,7 @@
+,mean,std,min,max
+0_tBodyAcc-mean()-X,0.274,0.068,-1.0,1.0
+3_tBodyAcc-std()-X,-0.608,0.439,-1.0,1.0
+40_tGravityAcc-mean()-X,0.669,0.515,-1.0,1.0
+123_tBodyGyro-std()-X,-0.721,0.301,-1.0,1.0
+200_tBodyAccMag-mean(),-0.548,0.467,-1.0,1.0
+281_fBodyAcc-energy()-X,-0.826,0.247,-1.0,1.0
