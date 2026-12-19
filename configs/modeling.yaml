@@ -1,0 +1,14 @@
+sample_rate: 50
+sensors: [total_acc, body_acc, body_gyro]
+folds: 3
+jobs: 2
+iterations: 3000
+grid:
+  Random Forest: {max_depth: [null, 16]}
+  SVM: {C: [1, 10]}
+  Logistic Regression: {C: [1, 10]}
+  KNN: {n_neighbors: [5, 11]}
+paths:
+  figures: reports/figures
+  output: reports/modeling
+  bundle: models/activity.joblib
