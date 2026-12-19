@@ -1,0 +1,202 @@
+{
+  "Random Forest": {
+    "accuracy": 0.9550072568940493,
+    "macro_f1": 0.956864747901005,
+    "per_class": {
+      "LAYING": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 267
+      },
+      "SITTING": {
+        "precision": 0.8304498269896193,
+        "recall": 0.9917355371900827,
+        "f1": 0.903954802259887,
+        "support": 242
+      },
+      "STANDING": {
+        "precision": 0.9904306220095693,
+        "recall": 0.80859375,
+        "f1": 0.8903225806451613,
+        "support": 256
+      },
+      "WALKING": {
+        "precision": 0.9683257918552036,
+        "recall": 0.981651376146789,
+        "f1": 0.9749430523917996,
+        "support": 218
+      },
+      "WALKING_DOWNSTAIRS": {
+        "precision": 1.0,
+        "recall": 0.9692307692307692,
+        "f1": 0.984375,
+        "support": 195
+      },
+      "WALKING_UPSTAIRS": {
+        "precision": 0.9802955665024631,
+        "recall": 0.995,
+        "f1": 0.9875930521091811,
+        "support": 200
+      }
+    },
+    "confusion_matrix": [
+      [
+        267,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        240,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        49,
+        207,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        214,
+        0,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        189,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        199
+      ]
+    ],
+    "labels": [
+      "LAYING",
+      "SITTING",
+      "STANDING",
+      "WALKING",
+      "WALKING_DOWNSTAIRS",
+      "WALKING_UPSTAIRS"
+    ]
+  },
+  "Logistic Regression": {
+    "accuracy": 0.9593613933236574,
+    "macro_f1": 0.9595118460206594,
+    "per_class": {
+      "LAYING": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 267
+      },
+      "SITTING": {
+        "precision": 0.8876404494382022,
+        "recall": 0.9793388429752066,
+        "f1": 0.931237721021611,
+        "support": 242
+      },
+      "STANDING": {
+        "precision": 0.9783549783549783,
+        "recall": 0.8828125,
+        "f1": 0.9281314168377823,
+        "support": 256
+      },
+      "WALKING": {
+        "precision": 0.933920704845815,
+        "recall": 0.9724770642201835,
+        "f1": 0.952808988764045,
+        "support": 218
+      },
+      "WALKING_DOWNSTAIRS": {
+        "precision": 0.9782608695652174,
+        "recall": 0.9230769230769231,
+        "f1": 0.9498680738786279,
+        "support": 195
+      },
+      "WALKING_UPSTAIRS": {
+        "precision": 0.9900990099009901,
+        "recall": 1.0,
+        "f1": 0.9950248756218906,
+        "support": 200
+      }
+    },
+    "confusion_matrix": [
+      [
+        267,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        237,
+        5,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        30,
+        226,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        212,
+        4,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        15,
+        180,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        200
+      ]
+    ],
+    "labels": [
+      "LAYING",
+      "SITTING",
+      "STANDING",
+      "WALKING",
+      "WALKING_DOWNSTAIRS",
+      "WALKING_UPSTAIRS"
+    ]
+  }
+}
